@@ -11,6 +11,42 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
+	name: "libstagefright_foundation-v31",
+	owner: "xiaomi",
+	vendor: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libstagefright_foundation-v31.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "libhidlbase-v34",
+	owner: "xiaomi",
+	vendor: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libhidlbase-v34.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
+	name: "libutils-v31",
+	owner: "xiaomi",
+	vendor: true,
+	compile_multilib: "32",
+	srcs: ["proprietary/vendor/lib/libutils-v31.so"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+}
+
+cc_prebuilt_library_shared {
 	name: "libccci_util_sys",
 	owner: "xiaomi",
 	strip: {
