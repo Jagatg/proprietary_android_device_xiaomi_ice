@@ -658,9 +658,6 @@ PRODUCT_PACKAGES += \
     libthermalalgo \
     libthha \
     libtqvalidate \
-    libtranslator_mapi_v3.0 \
-    libtranslator_mdmi_v2.8.2 \
-    libtranslator_utils \
     libtrm \
     libudf \
     libufwriter \
